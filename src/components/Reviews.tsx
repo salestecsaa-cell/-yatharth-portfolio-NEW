@@ -49,7 +49,7 @@ const Reviews = () => {
           CLIENT <span>REVIEWS</span>
         </h2>
         <p className="reviews-summary">
-          5.0 from 45 reviews on Upwork · 100% Job Success · Top Rated Plus
+          5.0 from 47 reviews on Upwork · 100% Job Success · Top Rated Plus
         </p>
 
         <div className="reviews-grid">

@@ -12,6 +12,17 @@ export default defineConfig({
         aiUgcAds: "services/ai-ugc-ads/index.html",
         performanceVideoAds: "services/performance-video-ads/index.html",
         aiUgcAdsCost: "insights/ai-ugc-ads-cost/index.html",
+        servicesHub: "services/index.html",
+        aiVideoAds: "services/ai-video-ads/index.html",
+        aiCartoonAds: "services/ai-cartoon-ads/index.html",
+        aiPixarStyleAds: "services/ai-pixar-style-ads/index.html",
+        aiClaymationAds: "services/ai-claymation-ads/index.html",
+        aiPodcastAds: "services/ai-podcast-ads/index.html",
+        aiCartoonVideos: "services/ai-cartoon-videos/index.html",
+        aiSongAds: "services/ai-song-ads/index.html",
+        aiDramaAds: "services/ai-drama-ads/index.html",
+        shortFormVideoAds: "services/short-form-video-ads/index.html",
+        ugcAds: "services/ugc-ads/index.html",
       },
       output: {
         manualChunks: {

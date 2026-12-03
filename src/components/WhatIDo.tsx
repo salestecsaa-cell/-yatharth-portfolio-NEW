@@ -138,11 +138,39 @@ const WhatIDo = () => {
                 <a href="/services/ai-ugc-ads/" className="what-link" data-cursor="disable">
                   AI UGC ads
                 </a>
-                ,{" "}
+                {", "}
                 <a href="/services/performance-video-ads/" className="what-link" data-cursor="disable">
-                  direct-response Meta ads
+                  direct-response AI ads
                 </a>
-                , reels and AI-powered video content, edited for hook strength, retention and paid-social performance.
+                {" in "}
+                <a href="/services/ai-cartoon-ads/" className="what-link" data-cursor="disable">
+                  cartoon
+                </a>
+                {", "}
+                <a href="/services/ai-pixar-style-ads/" className="what-link" data-cursor="disable">
+                  Pixar
+                </a>
+                {", "}
+                <a href="/services/ai-claymation-ads/" className="what-link" data-cursor="disable">
+                  claymation
+                </a>
+                {", "}
+                <a href="/services/ai-song-ads/" className="what-link" data-cursor="disable">
+                  song
+                </a>
+                {" and "}
+                <a href="/services/ai-drama-ads/" className="what-link" data-cursor="disable">
+                  drama
+                </a>
+                {" styles, plus "}
+                <a href="/services/short-form-video-ads/" className="what-link" data-cursor="disable">
+                  reels
+                </a>
+                {" and "}
+                <a href="/services/ai-video-ads/" className="what-link" data-cursor="disable">
+                  AI-powered video content
+                </a>
+                {", edited for hook strength, retention and paid-social performance."}
               </p>
               <h5>Softwares & Tools</h5>
               <div className="what-content-flex">
