@@ -1,6 +1,7 @@
 import { lazy, PropsWithChildren, Suspense, useEffect, useRef, useState } from "react";
 import About from "./About";
 import Contact from "./Contact";
+import FAQ from "./FAQ";
 import Cursor from "./Cursor";
 import Landing from "./Landing";
 import Navbar from "./Navbar";
@@ -52,6 +53,8 @@ const MainContainer = ({ children }: PropsWithChildren) => {
             <Work />
 
             <Reviews />
+
+            <FAQ />
 
             <Contact />
           </div>
